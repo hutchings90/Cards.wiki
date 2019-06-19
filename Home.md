@@ -20,6 +20,6 @@ Game features will be expanded in Phase 3.
 ## Phase 4
 Phase 4 consists of goals that would push the game closer to a real deployment. These goals range from actual expectations to stretch goals. They are ordered by priority for considering the game complete.
 ### Goals
-* Polish UI.
+* Polish the UI.
 * Expand character cards by adding things such as defense, effect actions, and types.
-* Make AI intelligent.
+* Make the AI intelligent.
