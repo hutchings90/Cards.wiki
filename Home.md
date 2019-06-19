@@ -1,5 +1,5 @@
 # Card Game
-This project will be split into certain phases of development. How far this project gets is not yet determined, but these phases will help keep design and implementation moving without getting hung up on unnecessary details.
+This project will be split into certain phases of development. How far this project gets is not yet determined, but these phases will help keep design and implementation moving.
 ## Phase 1
 The most basic pieces necessary to allow interaction between the game and a human player will be done in phase 1.
 ### Goals
