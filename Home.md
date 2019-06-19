@@ -1,7 +1,7 @@
 # Card Game
 This project will be split into certain phases of development. How far this project gets is not yet determined, but these phases will help keep design and implementation moving.
 ## Phase 1
-The most basic pieces necessary to allow interaction between the game and a human player will be done in phase 1.
+The most basic pieces necessary to allow interaction between the game and a human player will be done in Phase 1.
 ### Goals
 * Implement the fundamental code structures for objects that will represent cards, decks, and players.
 * Implement a simple view that a human player can use to interact with the game's structures.
